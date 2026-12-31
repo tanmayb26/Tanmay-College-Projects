@@ -1,62 +1,97 @@
-RESQNET - Smart Emergency Resource Allocation System
-=====================================================
+# EMERGENCY SYSTEM
+## Smart Emergency Resource Allocation System (RESQNET)
 
-PROJECT FILES
--------------
-main.c          Main menu and program control
-common.h        Emergency, Resource and ProcessedEmergency structures
-emergency.c/h   Module 1: Register Emergency
-                Module 2: Display Pending Emergencies
-resources.c/h   Module 3: Register Resources
-                Module 4: View Resources + Linear Search
-processing.c/h  Module 5: Process highest-priority emergency
-                Module 6: Allocate a compatible available resource
-report.c/h      Module 7: Display processed emergency report
+### 1. PROJECT OVERVIEW
+Emergency System is a C language based project designed to manage emergency requests and allocate available resources according to their priority.
 
-DATA STRUCTURES USED
---------------------
-1. Structure: stores emergency and resource details.
-2. Linked List: stores pending emergencies and resources.
-3. Priority Queue: pending emergencies are maintained in ascending priority order.
-4. FIFO: when priorities are equal, the earlier registered request stays first.
-5. Linear Search: scans resources to find an available compatible resource.
+This project demonstrates the practical implementation of Data Structures such as Linked Lists, Priority Queues and Searching Algorithms.
 
-PRIORITY
---------
-1 = Critical
-2 = High
-3 = Medium
-4 = Low
+### 2. MAIN FEATURES
+1. Register Emergency
+2. Display Pending Emergencies
+3. Register Resources
+4. Display Available Resources
+5. Process Emergency
+6. Allocate Resources
+7. Display Emergency Report
+8. Priority-Based Emergency Processing
 
-RESOURCE MATCHING (CLASSROOM SIMULATION)
-----------------------------------------
-Accident/Medical/Health -> Ambulance, Doctor or Medical resource
-Fire                   -> Fire Engine / resource containing "Fire"
-Rescue                 -> Rescue Team / resource containing "Rescue" or "Team"
-Food                   -> Food Kit / resource containing "Food"
-Other emergency types  -> first available resource
+### 3. DATA STRUCTURES USED
+- Structure – Stores emergency and resource details.
+- Linked List – Maintains emergency requests and resources.
+- Priority Queue – Processes emergencies according to priority.
+- FIFO – Processes older requests first when priorities are equal.
+- Linear Search – Searches for available resources.
 
-HOW TO COMPILE (GCC)
---------------------
-Open PowerShell or Command Prompt in this folder and run:
+### 4. PRIORITY LEVELS
+1 – Critical  
+2 – High  
+3 – Medium  
+4 – Low
 
-gcc main.c emergency.c resources.c processing.c report.c -o EmergencySystem.exe
+Critical emergencies are processed before lower-priority emergencies.
 
-Then run:
+### 5. SOFTWARE REQUIREMENTS
+- Programming Language: C
+- Compiler: GCC (MinGW / MSYS2)
+- Operating System: Windows
+- IDE: Visual Studio Code (Recommended)
+
+### 6. PROJECT FILES
+- resqnet.c – Main C source code.
+- README.txt – Project documentation.
+
+Note: If your source file has a different name, use that filename in the compilation command.
+
+### 7. HOW TO COMPILE AND RUN
+
+**Step 1: Open Project Folder**
+
+Open the Emergency System project folder in Visual Studio Code.
+
+**Step 2: Open Terminal**
+
+Select Terminal → New Terminal.
+
+**Step 3: Compile the Program**
+
+Run the following GCC command:
+
+gcc resqnet.c -o EmergencySystem.exe
+
+**Step 4: Run the Program**
+
+After successful compilation, execute:
 
 .\EmergencySystem.exe
 
-USAGE
------
-1. Register emergency requests.
-2. Register suitable resources.
-3. Display pending requests/resources if needed.
-4. Select option 5 to move the highest-priority request for processing.
-5. Select option 6 to allocate a compatible resource and complete it.
-6. Select option 7 to see the processed report.
+**Step 5: Check Output**
 
-IMPORTANT
----------
-This is a classroom programming simulation, not a real emergency dispatch system.
-An allocated resource is marked unavailable. This project does not include a
-resource-return/release option or persistent file storage; data resets on exit.
+The Emergency System menu will appear in the terminal. Select the required option to use the application.
+
+### 8. SAMPLE WORKFLOW
+1. Register a new emergency request.
+2. Enter request ID and person details.
+3. Select the emergency type and priority.
+4. Register available resources.
+5. View pending emergency requests.
+6. Process the next emergency.
+7. Allocate an available resource.
+8. Display the emergency report.
+
+### 9. LEARNING OUTCOMES
+- Understanding Linked Lists.
+- Implementation of Priority Queues.
+- Understanding FIFO concepts.
+- Applying Searching Algorithms.
+- Practical implementation of Data Structures using C.
+
+### 10. IMPORTANT NOTE
+This project is developed for educational and academic purposes only. It is a programming simulation and is not a real emergency dispatch system.
+
+For actual emergencies, contact the appropriate emergency services.
+
+---
+Project Name: Emergency System (RESQNET)  
+Project Type: Data Structures and C Programming  
+
